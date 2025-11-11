@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PinkStore | Moda com Estilo 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>💗 PinkStore</h1>
+    <p>Seu estilo, sua beleza, seu momento!</p>
+  </header>
+
+  <main class="container">
+    <!-- 🔍 Busca e ordenação -->
+    <section class="controls">
+      <div class="search-area">
+        <input type="text" id="searchInput" placeholder="Buscar produto..." />
+        <button id="btnSearch" class="btn primary">Buscar</button>
+      </div>
+      <div class="sort-area">
+        <button id="sortName" class="btn secondary">Ordenar por Nome</button>
+        <button id="sortPrice" class="btn secondary">Ordenar por Preço</button>
+      </div>
+    </section>
+
+    <!-- 🛍️ Produtos -->
+    <section id="productList" class="product-list"></section>
+
+    <!-- 🛒 Carrinho -->
+    <section class="cart">
+      <h2>🛒 Seu Carrinho</h2>
+      <div id="cartItems"></div>
+
+      <div class="cart-summary">
+        <label for="endereco">📦 Endereço / CEP:</label>
+        <input type="text" id="endereco" placeholder="Digite seu endereço ou CEP" />
+
+        <div class="frete-actions">
+          <button id="btnLocalizacao" class="btn light">📍 Localização Atual</button>
+          <button id="btnFrete" class="btn primary">Calcular Frete</button>
+        </div>
+
+        <p id="freteValor">Frete: R$ 0,00</p>
+        <p id="taxaCartao">Taxa Cartão: R$ 0,00</p>
+        <p id="totalValor"><strong>Total: R$ 0,00</strong></p>
+
+        <h3>💳 Pagamento</h3>
+        <div class="pagamento">
+          <label for="numeroCartao">Número do Cartão:</label>
+          <input type="text" id="numeroCartao" placeholder="0000 0000 0000 0000" maxlength="19">
+
+          <label for="nomeTitular">Nome no Cartão:</label>
+          <input type="text" id="nomeTitular" placeholder="Nome completo">
+
+          <label for="validade">Validade:</label>
+          <input type="month" id="validade">
+
+          <label for="cvv">CVV:</label>
+          <input type="text" id="cvv" maxlength="3" placeholder="***">
+
+          <button id="btnFinalizar" class="btn success">Finalizar Compra 💳</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 PinkStore | Desenvolvido com 💗 e estilo.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
